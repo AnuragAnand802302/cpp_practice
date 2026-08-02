@@ -7,7 +7,7 @@ int main() {
     int n= str.size();
     for(int i=0;i<n;i++){
         if(islower(str[i])){
-            str[i]=toupper(str[i]);       // tolower(str[i]) can be used to convert uppercase to lowercase.
+            str[i]=toupper(str[i]);       // tolower(str[i]) can be used to convert uppercase to lowercase. vak=lid only for char
         }
     }
     cout<<"converted string is \n"<<str;
