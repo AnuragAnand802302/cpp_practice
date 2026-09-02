@@ -13,7 +13,7 @@ void bucket_sort(T* arr, int n){
     vector<vector<T>> buckets(n);
     for(int i=0;i<n;i++){
         double norm = static_cast<double>(arr[i]-min)/(max-min);
-        int key = norm*n;
+        int key = norm*n;  // here n multiplied is symbolizes the no. of bucket we want to create.
         if(key == n){
             key--;
         }
